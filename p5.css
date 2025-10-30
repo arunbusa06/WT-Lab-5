@@ -1,0 +1,160 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f1f8;
+  padding: 30px 15px;
+  color: #333;
+}
+
+/* CV Container */
+.cv-container {
+  width: 210mm;
+  min-height: 297mm;
+  margin: auto;
+  display: flex;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Left Column */
+.left-column {
+  width: 35%;
+  background: #e8daef;
+  padding: 30px 20px;
+  border-top-left-radius: 150px;
+  border-top-right-radius: 150px;
+  color: #4a235a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Profile Section */
+.profile-section {
+  text-align: center;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-section img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.profile-section h1 {
+  font-size: 1.6em;
+  margin: 15px 0 5px;
+  color: #4a235a;
+}
+
+.title {
+  font-size: 1.1em;
+  color: #7d3c98;
+  margin-bottom: 10px;
+}
+
+.contact {
+  font-size: 0.9em;
+  text-align: center;
+  color: #633974;
+}
+
+/* Left Column Sections */
+.section {
+  margin-top: 25px;
+  width: 100%;
+}
+
+.section h2 {
+  font-size: 1.1em;
+  border-bottom: 2px solid #d2b4de;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+  color: #4a235a;
+}
+
+/* Skill Bars */
+.skill {
+  font-size: 0.9em;
+  margin-bottom: 12px;
+}
+
+.bar {
+  background: #f2e5f7;
+  height: 8px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.fill {
+  height: 100%;
+  background: #af7ac5;
+  border-radius: 5px;
+}
+
+.fill-100 { width: 100%; }
+.fill-95  { width: 95%; }
+.fill-90  { width: 90%; }
+.fill-85  { width: 85%; }
+.fill-80  { width: 80%; }
+.fill-70  { width: 70%; }
+.fill-50  { width: 50%; }
+
+.subtext {
+  font-size: 0.85em;
+  color: #7d3c98;
+}
+
+/* Right Column */
+.right-column {
+  width: 65%;
+  background: #faf6fc;
+  padding: 40px 30px;
+}
+
+.right-column h2 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #7d3c98;
+  border-bottom: 2px solid #d2b4de;
+  padding-bottom: 5px;
+}
+
+.right-column p,
+.right-column ul {
+  font-size: 0.95em;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+/* Print Settings */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+
+  .cv-container {
+    box-shadow: none;
+    width: 100%;
+    margin: 0;
+  }
+}
